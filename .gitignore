@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Cache files
+.cache
+
+# Generated album art
+album_art.jpg
+album_art_240x320.jpg
+
+# Local editor metadata
+.lh/
